@@ -1,3 +1,7 @@
+## Version 1.0.9
+* Fixed bug that caused an occasional error when reading in existing Formant objects
+* Fixed a few typos
+
 ## Version 1.0.8
 
 * Fixed bug that caused the script to error out when a TextGrid tier did not have any label matches. 

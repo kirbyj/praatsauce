@@ -11,8 +11,8 @@ from acoustic data.
 If you use PraatSauce in your research, you can cite the current version as 
 follows:
 
-Kirby, James & Rasmus Puggaard-Rode (2025) *PraatSauce. Praat-based tools for
-spectral processing.* Version 1.0.8. GitHub: [kirbyj/praatsauce](https://github.com/kirbyj/praatsauce).
+Kirby, James & Rasmus Puggaard-Rode (2026) *PraatSauce. Praat-based tools for
+spectral processing.* Version 1.0.9. GitHub: [kirbyj/praatsauce](https://github.com/kirbyj/praatsauce).
 
 ## Getting started
 
